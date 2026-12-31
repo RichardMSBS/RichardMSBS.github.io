@@ -80,9 +80,9 @@ analytics:
 
 # Site Author
 author:
-  #name             : "Richard Baker-Strader"
+  name             : "Richard Baker-Strader"
   avatar           : "1561784074998.jpg"
-  #bio              : 
+  bio              : "Biologist, environmental scientist, and educator. Scuba evangelist. Friend to all the woodland creatures."
   employer         :
   pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : # "http://yourfullgooglescholarurl.com"
