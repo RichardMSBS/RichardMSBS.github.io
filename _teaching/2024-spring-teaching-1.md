@@ -6,7 +6,7 @@ date: 2024-01-31
 location: "San Francisco, CA, US"
 ---
 
-[Course Description (SFSU Bulletin)]("https://bulletin.sfsu.edu/courses/biol/#:~:text=BIOL%C2%A0101%20Human%20Biology%20Laboratory%20(Unit%3A%201)")
+[Course Description (SFSU Bulletin)](https://bulletin.sfsu.edu/courses/biol/#:~:text=BIOL%C2%A0101%20Human%20Biology%20Laboratory%20(Unit%3A%201))
 
 
 Course catalog description: Laboratory exercises demonstrating scientific processes, including the scientific method, analysis of data, and drawing appropriate conclusions.
