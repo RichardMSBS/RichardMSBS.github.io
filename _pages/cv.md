@@ -7,7 +7,8 @@ redirect_from:
   - /resume
 ---
 
-<div style="text-align: center"> </div>
+{% include base_path %}
 
-<iframe src="https://docs.google.com/document/d/e/2PACX-1vTnvJP_aXNwMrVu4IKxpW9d3olOP0OQOYMlC-hwbRfJQHBtmmYePwifSgrLaj-MKKSr2oIsWp_Jlujq/pub?embedded=true">
-</iframe>
+[Download CV (PDF)]({{ base_path }}/files/CV Baker-Strader 20261231.pdf){: .btn .btn--primary}
+
+<embed src="{{ base_path }}/files/CV Baker-Strader 20261231.pdf" type="application/pdf" width="100%" height="800px" />
