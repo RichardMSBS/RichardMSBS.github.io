@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-My full CV is available [here](https://drive.google.com/file/d/1RKLwFo6z9cea90wizNMdFEDgb1jHKxCg/view?usp=drive_link).
+I currently work in the Center for Comparative Genomics at the California Academy of Sciences, where I train and mentor researchers (from high school interns to grad students and beyond) to use modern molecular techniques to obtain and analyze DNA from museum specimens. We work with non-model organisms spanning the tree of life: so far, I've helped scientists working with amphibians, birds, insects, nudibranchs, plants, reptiles, sea stars, and spiders.
 
 I earned my MS in Integrative Biology in the [Cantley Lab of Plant Evolution](https://cantleylab.wixsite.com/jasoncantley) at San Francisco State University. My research focused on the population genetics of _Chenopodium oahuense_, an amaranth species complex endemic to the Hawaiian archipelago, with a special emphasis on the endangered subspecies _ilioense_ found only on the northern cliffs of Moloka‘i. We found that each known population of _C. oahuense_ ssp. _ilioense_ is genetically distinct from one another, with very little evidence of intermixing and introgression; this is likely because of increasing geographic isolation caused by extensive habitat loss to human development, herbivory by invasive _Axis_ deer, and possibly poor pollen distribution due to low-pressure eddies caused by interactions between prevailing winds and the plants' cliffside habitat.
 
