@@ -2,7 +2,6 @@
 title: "Organic Chemistry II"
 collection: teaching
 type: "Undergraduate class (Learning Assistant)"
-permalink: /teaching/2023-spring-teaching-1
 venue: "University of Southern California, Department of Chemistry"
 date: 2023-01-09
 location: "Los Angeles, CA, US"
