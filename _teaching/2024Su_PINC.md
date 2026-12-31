@@ -4,7 +4,6 @@ collection: teaching
 type: "Undergraduate course (Peer mentor)"
 venue: "San Francisco State University, Department of Biology"
 permalink: https://www.sfsu.edu/departments/promoting-inclusivity-computing/our-programs-pinc/pinc-summer-program
-date: 2024
 location: "San Francisco, California, US"
 ---
 
