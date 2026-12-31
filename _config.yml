@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Richard Baker-Strader"
 title_separator          : "-"
 name                     : &name "Richard Baker-Strader"
-description              : &description "Biologist, environmental scientist, and educator. Scuba evangelist. Friend to all the woodland creatures."
+description              : &bio "Biologist, environmental scientist, and educator. Scuba evangelist. Friend to all the woodland creatures."
 url                      : https://richardmsbs.github.io/ # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "RichardMSBS.github.io"
@@ -80,10 +80,9 @@ analytics:
 
 # Site Author
 author:
-  name             : 
+  #name             : "Richard Baker-Strader"
   avatar           : "1561784074998.jpg"
-  bio              : 
-  location         : "San Francisco, CA"
+  #bio              : 
   employer         :
   pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : # "http://yourfullgooglescholarurl.com"
