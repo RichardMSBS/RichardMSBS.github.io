@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Research"
+title: "Research experience"
 permalink: /research/
 author_profile: true
 ---
