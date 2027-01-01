@@ -1,16 +1,16 @@
 # main links links
-main:
-  - title: "Research Experience"
-    url: /research/
+#main:
+#  - title: "Research Experience"
+#    url: /research/
 
-  - title: "Teaching Experience"
-    url: /teaching/ 
+#  - title: "Teaching Experience"
+#    url: /teaching/ 
 
-  - title: "Mentorship Philosophy"
-    url: /philosophy/
+#  - title: "Mentorship Philosophy"
+#    url: /philosophy/
 
-  - title: "Presentations"
-    url: /talks/
+#  - title: "Presentations"
+#    url: /talks/
   
 #  - title: "Portfolio"
 #    url: /portfolio/
@@ -18,8 +18,8 @@ main:
 #  - title: "Blog Posts"
 #    url: /year-archive/
     
-  - title: "CV"
-    url: /cv/
+#  - title: "CV"
+#    url: /cv/
     
  # - title: "Guide"
  #   url: /markdown/
