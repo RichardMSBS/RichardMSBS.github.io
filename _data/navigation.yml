@@ -6,8 +6,11 @@ main:
   - title: "Presentations"
     url: /talks/    
 
-  - title: "Teaching"
-    url: /teaching/    
+  - title: "Teaching Experience"
+    url: /teaching/ 
+
+  - title: "Mentorship Philosophy"
+    url: /philosophy/
     
 #  - title: "Portfolio"
 #    url: /portfolio/
