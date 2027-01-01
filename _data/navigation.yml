@@ -3,15 +3,15 @@ main:
   - title: "Research Experience"
     url: /research/
 
-  - title: "Presentations"
-    url: /talks/    
-
   - title: "Teaching Experience"
     url: /teaching/ 
 
   - title: "Mentorship Philosophy"
     url: /philosophy/
-    
+
+  - title: "Presentations"
+    url: /talks/
+  
 #  - title: "Portfolio"
 #    url: /portfolio/
         
