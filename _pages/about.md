@@ -15,3 +15,6 @@ I earned my MS in Integrative Biology in the [Cantley Lab of Plant Evolution](ht
 My undergraduate research took place under the supervision of [Maddelyn Harden](https://www.researchgate.net/profile/Maddelyn-Harden) and [Sergey Nuzhdin](https://dornsife.usc.edu/nlab/people/) at the University of Southern California's [Sergey Nuzhdin Lab](https://dornsife.usc.edu/nlab/). My bachelor's degree in Environmental Science & Health was awarded by the USC Wrigley Institute for Environment & Sustainability, then called the USC Wrigley Institute for Environmental Studies.
 
 In another life, I served in the United States Marine Corps as an avionics technician on the KC-130J, a medium-sized cargo plane/aerial refueling tanker. My highest rank was Sergeant (E-5), and my highest-responsibility position was Avionics Division Lead for Special Purpose Marine Air-Ground Task Force, Crisis Response, Central Command, in support of Operation Inherent Resolve. I also managed my squadron's Compass Calibration program, where I was responsible for the standby navigation systems for approximately a dozen aircraft.
+<br>
+<br>
+<br>
