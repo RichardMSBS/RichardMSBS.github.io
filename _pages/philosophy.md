@@ -5,7 +5,7 @@ permalink: /philosophy/
 author_profile: true
 ---
 
-My mother dropped out of junior college; my father, out of the fifth grade. When I was born, they decided that I would be homeschooled. In light of these auspicious beginnings, my career in biological research was off to a shaky start. I know that I would not have reached academia, much less been successful here, without a host of very patient and long-suffering mentors. This knowledge forms the core of my mentorship philosophy: be patient; be kind; and pay it forward.
+My mother dropped out of junior college; my father, out of the fifth grade. When I was born, they decided that I would be homeschooled. From these auspicious beginnings, a career in biological research seemed unlikely. I know that I would not have reached academia, much less been successful here, without a host of very patient and long-suffering mentors. This knowledge forms the core of my mentorship philosophy: be patient; be kind; and pay it forward.
 
 Although I did graduate from a correspondence-based high school, I did not even consider college until my early twenties. This began at the retail counter at a department store, where one of my regular customers—a trained therapist, which I choose to believe was unrelated—decided I had potential. Every time she came to my counter, she would suggest that I enroll in our local community college. I raised objections and hesitations, but I was playing tic-tac-toe with a chessmaster. In the spring of 2013, I stepped onto a campus for the first time.
 
