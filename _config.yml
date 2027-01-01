@@ -209,6 +209,8 @@ defaults:
     values:
       layout: single
       author_profile: true
+      sidebar:
+        nav: "sidebar-nav"
   # _research
   - scope:
       path: ""
@@ -321,3 +323,5 @@ compress_html:
 
 gh_edit_link: true # show or hide edit this page link
 gh_edit_link_text: "Edit this page on GitHub"
+
+
